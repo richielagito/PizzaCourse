@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Elite Pizza Masterclass</title>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+        <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <script id="tailwind-config">
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        colors: {
+                            primary: "#ec4913",
+                            "background-light": "#f8f6f6",
+                            "background-dark": "#221510",
+                        },
+                        fontFamily: {
+                            display: ["Be Vietnam Pro", "sans-serif"],
+                            body: ["Noto Sans", "sans-serif"],
+                        },
+                        borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+                    },
+                },
+            };
+        </script>
+    </head>
+    <body class="bg-background-light dark:bg-background-dark font-display text-[#181311] dark:text-[#f4f1f0]">
+        <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+            <header class="sticky top-0 z-50 w-full bg-white/90 dark:bg-[#181311]/90 backdrop-blur-md border-b border-[#f4f1f0] dark:border-[#3a2e2a]">
+                <div class="flex items-center justify-between px-6 lg:px-10 py-4 max-w-7xl mx-auto">
+                    <div class="flex items-center gap-3">
+                        <div class="size-8 text-primary flex items-center justify-center">
+                            <span class="material-symbols-outlined text-3xl">local_pizza</span>
+                        </div>
+                        <h2 class="text-xl font-bold tracking-tight text-[#181311] dark:text-white">Elite Pizza Masterclass</h2>
+                    </div>
+                    <div class="hidden md:flex items-center gap-8">
+                        <nav class="flex gap-6">
+                            <a class="text-sm font-medium hover:text-primary transition-colors" href="#chef">The Chef</a>
+                            <a class="text-sm font-medium hover:text-primary transition-colors" href="#curriculum">Curriculum</a>
+                            <a class="text-sm font-medium hover:text-primary transition-colors" href="#testimonials">Testimonials</a>
+                            <a class="text-sm font-medium hover:text-primary transition-colors" href="#location">Details</a>
+                        </nav>
+                        <button class="bg-primary hover:bg-primary/90 text-white text-sm font-bold py-2.5 px-6 rounded-lg transition-all shadow-lg hover:shadow-primary/30">Reserve Your Spot</button>
+                    </div>
+                    <button id="mobile-menu-btn" class="md:hidden text-[#181311] dark:text-white">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+
+                <div
+                    id="mobile-menu"
+                    class="hidden md:hidden bg-white/95 dark:bg-[#181311]/95 backdrop-blur-md border-t border-[#f4f1f0] dark:border-[#3a2e2a] px-6 py-6 flex flex-col gap-6 absolute top-full left-0 w-full shadow-2xl transition-all duration-300 transform origin-top"
+                >
+                    <nav class="flex flex-col gap-4">
+                        <a class="text-base font-medium hover:text-primary transition-colors py-2 border-b border-gray-100 dark:border-gray-800" href="#chef">The Chef</a>
+                        <a class="text-base font-medium hover:text-primary transition-colors py-2 border-b border-gray-100 dark:border-gray-800" href="#curriculum">Curriculum</a>
+                        <a class="text-base font-medium hover:text-primary transition-colors py-2 border-b border-gray-100 dark:border-gray-800" href="#testimonials">Testimonials</a>
+                        <a class="text-base font-medium hover:text-primary transition-colors py-2" href="#location">Details</a>
+                    </nav>
+                    <button class="bg-primary hover:bg-primary/90 text-white text-base font-bold py-3 px-6 rounded-lg transition-all shadow-lg hover:shadow-primary/30 w-full">Reserve Your Spot</button>
+                </div>
+            </header>
+            <section
+                class="relative w-full h-[85vh] flex items-center justify-center bg-cover bg-center"
+                data-alt="Close up of artisanal pizza dough being stretched by hand"
+                style="
+                    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+                        url('https://lh3.googleusercontent.com/aida-public/AB6AXuA6hKkL3Y1zwkL1UybpYMWSoQ1Z5g-kOn3z1ecszjrSzCKsngx3skHA_SuYCG7h0qWC-zUihJG0AlMpZ4jS9GZDmgTpGMx_6tEYuPyKlxXeTeZa6p5ToGK0nYLuPbd5lF1w0S4Db2pPwOb1YanSWNOUV3ASzQvB-UhuhPUH5-mwUH-PpYtuxD5njBpiCEkMf0wJ50B7NSiDTFmzxFzh91uYsK8YllJSCD0cJznnowl_uisg2iEMGEeoF5fMQx74vypNGm68h7uoN0Qv');
+                "
+            >
+                <div class="max-w-4xl px-6 text-center text-white z-10">
+                    <span class="inline-block py-1 px-3 rounded-full bg-primary/20 border border-primary/40 text-primary-50 text-xs font-bold uppercase tracking-wider mb-6 backdrop-blur-sm"> Jakarta • November 12th, 2026 </span>
+                    <h1 class="text-5xl md:text-7xl font-black leading-tight tracking-tight mb-6 drop-shadow-lg">Master the Art of <br />Neapolitan Pizza</h1>
+                    <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light leading-relaxed">Join us for the 5th Annual Jakarta Pizza Masterclass. An intimate, hands-on workshop strictly limited to 12 participants.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                        <button class="bg-primary hover:bg-primary/90 text-white text-base font-bold py-4 px-8 rounded-lg transition-all shadow-xl hover:shadow-primary/40 w-full sm:w-auto">Secure Your Apron</button>
+                        <button class="bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/30 text-base font-bold py-4 px-8 rounded-lg transition-all w-full sm:w-auto flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-lg">play_circle</span>
+                            Watch Trailer
+                        </button>
+                    </div>
+                    <p class="mt-6 text-sm text-gray-300 flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-base">verified</span>
+                        Only 3 spots remaining
+                    </p>
+                </div>
+                <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-white/50">
+                    <span class="material-symbols-outlined text-3xl">keyboard_arrow_down</span>
+                </div>
+            </section>
+            <section class="py-12 bg-white dark:bg-[#1a120e] border-b border-[#f4f1f0] dark:border-[#3a2e2a]">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="flex flex-col items-center justify-center p-6 border-r-0 md:border-r border-[#e6dedb] dark:border-[#3a2e2a] last:border-0">
+                            <p class="text-[#896b61] dark:text-[#a08a82] text-sm font-semibold uppercase tracking-wider mb-2">Annual Event</p>
+                            <p class="text-[#181311] dark:text-white text-4xl font-black">5th Edition</p>
+                        </div>
+                        <div class="flex flex-col items-center justify-center p-6 border-r-0 md:border-r border-[#e6dedb] dark:border-[#3a2e2a] last:border-0">
+                            <p class="text-[#896b61] dark:text-[#a08a82] text-sm font-semibold uppercase tracking-wider mb-2">Exclusive Access</p>
+                            <p class="text-[#181311] dark:text-white text-4xl font-black">12 Guests</p>
+                        </div>
+                        <div class="flex flex-col items-center justify-center p-6 border-r-0 md:border-r border-[#e6dedb] dark:border-[#3a2e2a] last:border-0">
+                            <p class="text-[#896b61] dark:text-[#a08a82] text-sm font-semibold uppercase tracking-wider mb-2">Chef Experience</p>
+                            <p class="text-[#181311] dark:text-white text-4xl font-black">20+ Years</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-20 lg:py-28 max-w-7xl mx-auto px-6" id="chef">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="w-full lg:w-1/2 relative">
+                        <div class="absolute -top-6 -left-6 w-24 h-24 border-t-4 border-l-4 border-primary rounded-tl-3xl z-0"></div>
+                        <div class="absolute -bottom-6 -right-6 w-24 h-24 border-b-4 border-r-4 border-primary rounded-br-3xl z-0"></div>
+                        <div
+                            class="relative z-10 aspect-[4/5] w-full rounded-2xl bg-cover bg-center shadow-2xl overflow-hidden"
+                            data-alt="Chef Marco smiling in a professional kitchen holding a pizza peel"
+                            style="
+                                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDKC2P9Y7rHdpkmbn9bzhOaVrq7ORmR2x89oCY0mN4jdzD-CcgVz889dW8vCGn_3wonS6BkfSewDtRNYFaamo7FBW0OH383pYp0nIF4B75J-fAxtHc-A3jFg2tso-ujeIt90cC-28tzZwliKZ1ozH7Hc1fvZrn6BRXFuQoHAXkddOxftZAgWfbxjMxVNLKC1x0e_0M9afaV_zsEZqWJ0AlcgA_7ej-oPZTRxxgqr5yBNDdMzd1WpFtJmxAFaQ-7rSWEAgm7pg3YrrCS');
+                            "
+                        >
+                            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-8">
+                                <p class="text-white text-xl font-bold">Chef Marco Rossi</p>
+                                <p class="text-gray-300 text-sm">Naples, Italy</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 flex flex-col gap-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="h-px w-8 bg-primary"></span>
+                            <span class="text-primary font-bold uppercase tracking-wider text-sm">The Master</span>
+                        </div>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-[#181311] dark:text-white leading-tight">Meet the Architect of <br /><span class="text-primary">Perfect Dough</span></h2>
+                        <p class="text-lg text-[#5a4e48] dark:text-[#d0c4bf] leading-relaxed">
+                            With a career spanning from the cobblestone streets of Naples to the finest kitchens in Jakarta, Chef Marco brings authentic techniques to this intimate workshop. He doesn't just teach recipes; he teaches the
+                            physics and soul of fermentation.
+                        </p>
+                        <div class="flex flex-col gap-4 mt-4">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-primary/10 p-3 rounded-lg text-primary flex items-center justify-center">
+                                    <span class="material-symbols-outlined">restaurant</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg dark:text-white">Michelin Training</h4>
+                                    <p class="text-sm text-[#5a4e48] dark:text-[#a08a82]">Trained under 3-star Michelin chefs in Southern Italy.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="bg-primary/10 p-3 rounded-lg text-primary flex items-center justify-center">
+                                    <span class="material-symbols-outlined">science</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg dark:text-white">The Science of Yeast</h4>
+                                    <p class="text-sm text-[#5a4e48] dark:text-[#a08a82]">Master the 72-hour fermentation process for digestibility.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-[#fcfafa] dark:bg-[#1e1612] py-20 lg:py-28" id="curriculum">
+                <div class="max-w-4xl mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl lg:text-4xl font-bold text-[#181311] dark:text-white mb-4">Class Curriculum</h2>
+                        <p class="text-[#5a4e48] dark:text-[#a08a82]">From flour to fire, we cover every variable.</p>
+                    </div>
+                    <div class="flex flex-col gap-4" id="curriculum-accordion">
+                        <div class="group bg-white dark:bg-[#2a201c] rounded-xl p-6 shadow-sm border border-[#f0ebe9] dark:border-[#3a2e2a] hover:border-primary/50 transition-all cursor-pointer accordion-item">
+                            <div class="flex justify-between items-center accordion-header">
+                                <div class="flex gap-4 items-center">
+                                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white font-bold text-sm">1</span>
+                                    <h3 class="text-xl font-bold text-[#181311] dark:text-white">The Mother Dough</h3>
+                                </div>
+                                <span class="material-symbols-outlined text-[#896b61] group-hover:text-primary transition-transform duration-300 icon-expand">expand_more</span>
+                            </div>
+                            <div class="grid grid-rows-[1fr] transition-[grid-template-rows] duration-300 ease-out accordion-content">
+                                <div class="overflow-hidden">
+                                    <div class="mt-4 pl-12 text-[#5a4e48] dark:text-[#d0c4bf] pb-2">Understanding hydration percentages, flour selection (00 vs. Bread flour), and managing yeast cultures in tropical climates.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group bg-white dark:bg-[#2a201c] rounded-xl p-6 shadow-sm border border-[#f0ebe9] dark:border-[#3a2e2a] hover:border-primary/50 transition-all cursor-pointer accordion-item">
+                            <div class="flex justify-between items-center accordion-header">
+                                <div class="flex gap-4 items-center">
+                                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10 text-primary font-bold text-sm group-hover:bg-primary group-hover:text-white transition-colors">2</span>
+                                    <h3 class="text-xl font-bold text-[#181311] dark:text-white">Sourcing &amp; Sauce</h3>
+                                </div>
+                                <span class="material-symbols-outlined text-[#896b61] group-hover:text-primary transition-transform duration-300 icon-expand">expand_more</span>
+                            </div>
+                            <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out accordion-content">
+                                <div class="overflow-hidden">
+                                    <div class="mt-4 pl-12 text-[#5a4e48] dark:text-[#d0c4bf] pb-2">Selecting the best San Marzano tomatoes, balancing acidity and sweetness, and sourcing high-quality mozzarella closer to home.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group bg-white dark:bg-[#2a201c] rounded-xl p-6 shadow-sm border border-[#f0ebe9] dark:border-[#3a2e2a] hover:border-primary/50 transition-all cursor-pointer accordion-item">
+                            <div class="flex justify-between items-center accordion-header">
+                                <div class="flex gap-4 items-center">
+                                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10 text-primary font-bold text-sm group-hover:bg-primary group-hover:text-white transition-colors">3</span>
+                                    <h3 class="text-xl font-bold text-[#181311] dark:text-white">The Stretch &amp; Launch</h3>
+                                </div>
+                                <span class="material-symbols-outlined text-[#896b61] group-hover:text-primary transition-transform duration-300 icon-expand">expand_more</span>
+                            </div>
+                            <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out accordion-content">
+                                <div class="overflow-hidden">
+                                    <div class="mt-4 pl-12 text-[#5a4e48] dark:text-[#d0c4bf] pb-2">Mastering the slap technique, stretching without tearing, and the confident launch from peel to steel.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group bg-white dark:bg-[#2a201c] rounded-xl p-6 shadow-sm border border-[#f0ebe9] dark:border-[#3a2e2a] hover:border-primary/50 transition-all cursor-pointer accordion-item">
+                            <div class="flex justify-between items-center accordion-header">
+                                <div class="flex gap-4 items-center">
+                                    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10 text-primary font-bold text-sm group-hover:bg-primary group-hover:text-white transition-colors">4</span>
+                                    <h3 class="text-xl font-bold text-[#181311] dark:text-white">Home Oven Mastery</h3>
+                                </div>
+                                <span class="material-symbols-outlined text-[#896b61] group-hover:text-primary transition-transform duration-300 icon-expand">expand_more</span>
+                            </div>
+                            <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out accordion-content">
+                                <div class="overflow-hidden">
+                                    <div class="mt-4 pl-12 text-[#5a4e48] dark:text-[#d0c4bf] pb-2">Hacking your home oven to maximize heat retention, using steels and stones, and achieving the perfect leopard-spotting.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-16 bg-[#fcfafa] dark:bg-[#1e1612]">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="relative mb-12 flex justify-center items-center">
+                        <div aria-hidden="true" class="absolute inset-0 flex items-center">
+                            <div class="w-full border-t border-[#e6dedb] dark:border-[#3a2e2a]"></div>
+                        </div>
+                        <div class="relative bg-[#fcfafa] dark:bg-[#1e1612] px-4">
+                            <span class="material-symbols-outlined text-[#a08a82] text-2xl">local_pizza</span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                        <div class="group relative h-72 w-full overflow-hidden rounded-2xl shadow-lg cursor-pointer">
+                            <div
+                                class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Close up of fresh basil leaves on mozzarella"
+                                style="
+                                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDT26sfOuJACz8nIi7aM6AYCaK9WJrzpqiqutTnWpYcVnMbnWzbCrbfj1M7cXSJsU8jQ6XXT_1LUfH_e3O8_Z02e6uLPl9WKdxE_zc16x_OEJP1Dl02YG8QPKhJM-rYXH4D3fdaWRzn1LJ962x-4AkqLophMOy2Mmf4J-R0qizl7LKqADK4IANAwg53n1koYDOVrafZLR5BEU2zvEY_GoXPAUqans8GhwJrTc-fipMvduzMuslO74bfFSCjNwspoQrxKg45gZFb0jgM');
+                                "
+                            ></div>
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500"></div>
+                        </div>
+                        <div class="group relative h-72 w-full overflow-hidden rounded-2xl shadow-lg cursor-pointer md:col-span-2">
+                            <div
+                                class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Wood fired pizza oven with burning fire inside"
+                                style="
+                                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCCuyfgtkxXFx8TdV2h6bb9RJb1Cejy3nmBOgRAbN-QQBNC-2jmvZ55BLpl4ekxZ-IpdvMb4hwOENu2nPBdasieIRTXRV5QtGaBBIBLGEnll8Ue3iTqN3e_cy9pe9MZCT-_HSxfZukEt9dmpj3kfE-uls5k1VVLhejFQkVK5k_U_wLcJ5euOr-TVk_GopwSlO_4n-Se2GPfbZJOpjoW5DEdhREy-qLk4-xApnF7rKm6W6Dw0O3CAUcOgU-yCv_FYOo0_gDtWElb9wr');
+                                "
+                            ></div>
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500"></div>
+                        </div>
+                        <div class="group relative h-72 w-full overflow-hidden rounded-2xl shadow-lg cursor-pointer">
+                            <div
+                                class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Hands dusting flour on a wooden table"
+                                style="
+                                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByN5iYkvx550Yy4MjbCQ2Crqh1XkhxH-jsAdynL8rP7nHL6Y-XNQf6PA_TJ2gL1vSDjD9CE04-n0XKQsoBE8fnjhpGAtkACcgSD7QJkn3C7wNOg_NtSW6zjucpvY8voYBa2bUV7vBx41P0cIPcPljQEAa_wDD0HvivKAo4vJiBplnHuAXHqhDslqSDX0BiMoY7C4LSmF7p_5rYzVcSyiNyYOwk9YW2j_NfjJEdOujTK7gPWztsvdXEdwnzDfh5Tw_nhrZi7T5sAFiW');
+                                "
+                            ></div>
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-20 lg:py-28 bg-white dark:bg-[#181311]" id="testimonials">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                        <div class="max-w-lg">
+                            <h2 class="text-3xl lg:text-4xl font-bold text-[#181311] dark:text-white mb-4">What Alumni Say</h2>
+                            <p class="text-[#5a4e48] dark:text-[#a08a82]">Join a community of home pizzaiolos who take their craft seriously.</p>
+                        </div>
+                        <div class="flex gap-2 mt-4 md:mt-0">
+                            <button class="p-2 rounded-full border border-[#e6dedb] hover:border-primary hover:text-primary transition-colors flex items-center justify-center">
+                                <span class="material-symbols-outlined">arrow_back</span>
+                            </button>
+                            <button class="p-2 rounded-full border border-[#e6dedb] hover:border-primary hover:text-primary transition-colors flex items-center justify-center">
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-[#fcfafa] dark:bg-[#221510] p-8 rounded-xl border border-[#f0ebe9] dark:border-[#3a2e2a] flex flex-col h-full">
+                            <div class="flex gap-1 text-primary mb-4">
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                            </div>
+                            <p class="text-[#181311] dark:text-[#e0e0e0] font-medium leading-relaxed italic mb-6 flex-grow">
+                                "I never thought my home oven could produce restaurant-quality pizza. The steel technique Chef Marco taught us was a game changer."
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-cover bg-center"
+                                    data-alt="Portrait of Sarah"
+                                    style="
+                                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIiCLg2wg-KIAJvHz5hTUuqlyLVn4CdBSHtX6mxCGT1ZkrGQOsWnuIjFBxzJlzspcdKEUE4328JeyLLwkbX5JDYmfD6QeEtoUV8xioZmB5WvgvlKfwqQ0ZakgYRchMUIQU4nu8eSarfNztA4i-gD-SFFN8cTu-Ks183e8wR9LaiIXVmWJbX7dadzNXxc3Tp_WnOTKZ6GvU1K338wtRAjgG0wV_xKqV9eB8Irj7mHJ-EBcBk1tfcgJq6wUT0TJTcOqJLxgeeoZy4lul');
+                                    "
+                                ></div>
+                                <div>
+                                    <p class="text-sm font-bold text-[#181311] dark:text-white">Sarah T.</p>
+                                    <p class="text-xs text-[#896b61]">Food Blogger</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-[#fcfafa] dark:bg-[#221510] p-8 rounded-xl border border-[#f0ebe9] dark:border-[#3a2e2a] flex flex-col h-full">
+                            <div class="flex gap-1 text-primary mb-4">
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                            </div>
+                            <p class="text-[#181311] dark:text-[#e0e0e0] font-medium leading-relaxed italic mb-6 flex-grow">
+                                "Worth every penny. The ingredients provided were top notch, and the intimate setting allowed for real 1-on-1 coaching."
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-cover bg-center"
+                                    data-alt="Portrait of James"
+                                    style="
+                                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCGBRavmLYbB4ouZ47CTN1vLSucu3a1SczcqYHzFQ4AvaCKS427OZEHNwqs0-IzfPMF_MtFuavrPRkAVVkKbVJxUon_tKtPtWTZ74v_wSouXm4EaQaJzaKbDgQO8COqlil_vJ_EGpEREubotWL4YFA7Ld5VWs8kHs8HSWOK_XxRer3HMi6Zoa-GeSl8Id0d-VN2DtwQQLYNcKRcgMFCgp3XW25JsJ6mr7wPCc6YJxVjF1F2KF4Rsi7GhXZwZss2PMQ9dfnHyGPxjF2x');
+                                    "
+                                ></div>
+                                <div>
+                                    <p class="text-sm font-bold text-[#181311] dark:text-white">James R.</p>
+                                    <p class="text-xs text-[#896b61]">Architect</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-[#fcfafa] dark:bg-[#221510] p-8 rounded-xl border border-[#f0ebe9] dark:border-[#3a2e2a] flex flex-col h-full">
+                            <div class="flex gap-1 text-primary mb-4">
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                                <span class="material-symbols-outlined text-sm">star</span>
+                            </div>
+                            <p class="text-[#181311] dark:text-[#e0e0e0] font-medium leading-relaxed italic mb-6 flex-grow">
+                                "The community aspect was surprising. I'm still in touch with the other attendees, sharing our weekly bake results."
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-cover bg-center"
+                                    data-alt="Portrait of Anita"
+                                    style="
+                                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-yvwJfiTAZ_-ChKRjak5aUvzx2qvFvKF38yaLdx3Er-yUekKn60IorHMaU6bg5Qq0PusZBbdc45TEC6ra13GI432_gIrmes-qXLiKeHteggxH32xX6tKvNvA-N81GzPgBqiHQeJEcfID-8q1iCzJO7Yvn7dUeeeWrtmDPH5_j0UW0GgTTQU3AlBg9SlMr0UcgNwq8oTxqESNiWwyNUYKx99GBOyvOd6jl84_UXUQB41vJnSNc8mNFrBDAYJgIbDaPOcZhmdBQLlID');
+                                    "
+                                ></div>
+                                <div>
+                                    <p class="text-sm font-bold text-[#181311] dark:text-white">Anita K.</p>
+                                    <p class="text-xs text-[#896b61]">Entrepreneur</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-20 lg:py-28 bg-[#221510] text-white relative overflow-hidden" id="location">
+                <div class="absolute top-0 right-0 w-1/2 h-full bg-[#181311] opacity-50 skew-x-12 translate-x-1/4"></div>
+                <div class="max-w-7xl mx-auto px-6 relative z-10">
+                    <div class="flex flex-col lg:flex-row gap-12 lg:gap-20">
+                        <div class="flex-1">
+                            <h2 class="text-3xl lg:text-5xl font-bold mb-6">Reserve Your Spot</h2>
+                            <p class="text-gray-400 mb-10 text-lg">Secure your place in Jakarta's most exclusive culinary event. Tickets include all ingredients, tools, wine pairing, and a take-home professional pizza kit.</p>
+                            <div class="space-y-6">
+                                <div class="flex gap-4 items-start">
+                                    <div class="p-3 bg-white/5 rounded-lg border border-white/10 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary">calendar_month</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-lg">Sunday, November 12th, 2026</h4>
+                                        <p class="text-gray-400">10:00 AM - 4:00 PM</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4 items-start">
+                                    <div class="p-3 bg-white/5 rounded-lg border border-white/10 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary">location_on</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-lg">Private Villa, Kemang</h4>
+                                        <p class="text-gray-400">South Jakarta (Exact address revealed upon booking)</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4 items-start">
+                                    <div class="p-3 bg-white/5 rounded-lg border border-white/10 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary">payments</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-lg">IDR 3,500,000</h4>
+                                        <p class="text-gray-400">All inclusive per person</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-10 h-64 w-full rounded-xl bg-gray-800 overflow-hidden relative grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+                                <div
+                                    class="w-full h-full bg-cover bg-center"
+                                    data-alt="Map view of South Jakarta area"
+                                    data-location="Jakarta"
+                                    style="
+                                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCRfAT-ofZVv0_bOXCjAB-KLy67vZFV9LY5JTAMZ44aM1hLMzobHlo8s97iy_WuLb-Wx0Q4UZXxAKX0RtCBmin-QvEo9MAkAOL89EjcClON5ibqpX_ILRN6-NSqJ6sras6Cs6RAOuOpW6mKkGCUiJI9jXYHHoyuElYxBNagkXSSxbpu2aj875k-Q7V12jdHv2c-CjbGHFIZ3r-4i6SkdTWdS-ZaLvx_Ad8aGoVoQf44YScBq02o4P5iS6ExSexDDsnulM02HyYuis37');
+                                    "
+                                >
+                                    <div class="absolute inset-0 flex items-center justify-center bg-black/40">
+                                        <span class="bg-white text-black px-4 py-2 rounded-full font-bold text-xs uppercase tracking-widest shadow-lg">Secret Location</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lg:w-[480px]">
+                            <div class="bg-white text-[#181311] p-8 rounded-2xl shadow-2xl">
+                                <h3 class="text-2xl font-bold mb-6">Registration</h3>
+                                <form class="space-y-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                                        <input class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Enter your name" type="text" />
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                                        <input class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Enter your email" type="email" />
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-1">Dietary Restrictions</label>
+                                        <input class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Any allergies?" type="text" />
+                                    </div>
+                                    <div class="pt-2">
+                                        <button class="w-full bg-primary hover:bg-[#d64211] text-white font-bold py-4 rounded-lg transition-all shadow-lg text-lg flex justify-center items-center gap-2" type="button">
+                                            Complete Booking
+                                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                                        </button>
+                                        <p class="text-center text-xs text-gray-500 mt-4 flex items-center justify-center gap-1">
+                                            <span class="material-symbols-outlined text-xs">lock</span>
+                                            Secure payment via Stripe
+                                        </p>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <footer class="bg-white dark:bg-[#181311] border-t border-[#f4f1f0] dark:border-[#3a2e2a] py-12">
+                <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-2 text-[#181311] dark:text-white">
+                        <span class="material-symbols-outlined text-primary">local_pizza</span>
+                        <span class="font-bold text-lg">Elite Pizza Masterclass</span>
+                    </div>
+                    <div class="flex gap-8 text-sm text-[#5a4e48] dark:text-[#a08a82]">
+                        <a class="hover:text-primary transition-colors" href="#">Terms</a>
+                        <a class="hover:text-primary transition-colors" href="#">Privacy</a>
+                        <a class="hover:text-primary transition-colors" href="#">Contact Support</a>
+                    </div>
+                    <div class="text-sm text-[#5a4e48] dark:text-[#a08a82]">© 2026 Jakarta Pizza Institute. All rights reserved.</div>
+                </div>
+            </footer>
+        </div>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                // Accordion Logic
+                const accordionItems = document.querySelectorAll(".accordion-item");
+
+                accordionItems.forEach((item) => {
+                    const header = item.querySelector(".accordion-header");
+                    const content = item.querySelector(".accordion-content");
+                    const icon = item.querySelector(".icon-expand");
+
+                    header.addEventListener("click", () => {
+                        const isOpen = content.classList.contains("grid-rows-[1fr]");
+
+                        // Close all valid items first
+                        accordionItems.forEach((otherItem) => {
+                            const otherContent = otherItem.querySelector(".accordion-content");
+                            const otherIcon = otherItem.querySelector(".icon-expand");
+                            if (otherContent !== content) {
+                                otherContent.classList.remove("grid-rows-[1fr]");
+                                otherContent.classList.add("grid-rows-[0fr]");
+                                otherIcon.style.transform = "rotate(0deg)";
+                            }
+                        });
+
+                        // Toggle current
+                        if (isOpen) {
+                            content.classList.remove("grid-rows-[1fr]");
+                            content.classList.add("grid-rows-[0fr]");
+                            icon.style.transform = "rotate(0deg)";
+                        } else {
+                            content.classList.remove("grid-rows-[0fr]");
+                            content.classList.add("grid-rows-[1fr]");
+                            icon.style.transform = "rotate(180deg)";
+                        }
+                    });
+                });
+
+                // Mobile Menu Logic
+                const mobileBtn = document.getElementById("mobile-menu-btn");
+                const mobileMenu = document.getElementById("mobile-menu");
+
+                if (mobileBtn && mobileMenu) {
+                    mobileBtn.addEventListener("click", () => {
+                        mobileMenu.classList.toggle("hidden");
+                        const icon = mobileBtn.querySelector("span");
+                        if (mobileMenu.classList.contains("hidden")) {
+                            icon.textContent = "menu";
+                        } else {
+                            icon.textContent = "close";
+                        }
+                    });
+
+                    // Close menu when clicking a link
+                    const mobileLinks = mobileMenu.querySelectorAll("a");
+                    mobileLinks.forEach((link) => {
+                        link.addEventListener("click", () => {
+                            mobileMenu.classList.add("hidden");
+                            mobileBtn.querySelector("span").textContent = "menu";
+                        });
+                    });
+                }
+            });
+        </script>
+    </body>
+</html>
